@@ -76,13 +76,6 @@ Converter visitantes em clientes através de:
 
 ---
 
-## 🔗 Contato
-
-📍 Santos - SP
-📞 WhatsApp: (13) 99999-9999
-
----
-
 ## 🧠 Possíveis Melhorias Futuras
 
 * Integração com API (leads / CRM)
